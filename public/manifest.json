@@ -1,0 +1,14 @@
+{
+  "name": "TaskSpark",
+  "description": "TaskSpark is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://2e81c9bd-4744-4446-8bea-7b18a4ebac7c.vercel.app",
+  "properties": {
+    "app": {
+      "name": "TaskSpark",
+      "description": "TaskSpark is a Base Mini App built with Zara.",
+      "url": "https://2e81c9bd-4744-4446-8bea-7b18a4ebac7c.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
